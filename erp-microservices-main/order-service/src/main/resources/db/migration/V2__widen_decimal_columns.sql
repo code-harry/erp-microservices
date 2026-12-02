@@ -1,0 +1,2 @@
+ALTER TABLE orders ALTER COLUMN total_amount TYPE DECIMAL(15,2);
+ALTER TABLE order_items ALTER COLUMN unit_price TYPE DECIMAL(15,2);
